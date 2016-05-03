@@ -4,7 +4,7 @@ The office project it's an ongoing project that tries to solve the needs of a ve
 
 * customer listing 
 * employee's working hours
-* inventory app
+* inventory
 * articles price list
 
 There is a [web frontend](https://github.com/xavitb3/office-web) and an [inventory ios app](https://github.com/xavitb3/office-inventory-ios) for now that consume the data provided by this backend.
