@@ -9,6 +9,11 @@ The office project it's an ongoing project that tries to solve the needs of a ve
 
 There is a [web frontend](https://github.com/xavitb3/office-web) and an [inventory ios app](https://github.com/xavitb3/office-inventory-ios) for now that consume the data provided by this backend.
 
+### Disclaimer
+
+The office project is not generic! it's oriented to help a very little company in a very little town.
+That doesn't mean it's not built to be scalable or that you can't play around with it to adapt it to your needs.
+
 ### The office backend project
 
 This project aims to solve the persistence and consuming of data through a RESTFUL API.
